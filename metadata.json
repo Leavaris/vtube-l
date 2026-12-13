@@ -1,0 +1,6 @@
+{
+  "name": "Leavaris VTuber Studio",
+  "description": "Live interactive 2D rigged VTuber studio and OBS broadcast overlay built from your streamer portrait for Twitch and YouTube.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

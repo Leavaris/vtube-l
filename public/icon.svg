@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A1E45" />
+      <stop offset="55%" stop-color="#19162B" />
+      <stop offset="100%" stop-color="#0E1019" />
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9D5CFF" />
+      <stop offset="100%" stop-color="#6424D6" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+
+  <!-- Subtle diagonal broadcast stripes -->
+  <path d="M-40 160 L220 -40 L310 -40 L-40 240 Z" fill="#7C3AED" fill-opacity="0.16" />
+  <path d="M120 550 L550 180 L550 280 L220 550 Z" fill="#7C3AED" fill-opacity="0.14" />
+
+  <!-- White sticker silhouette backdrop -->
+  <g transform="translate(256, 272)">
+    <!-- Shoulders -->
+    <path d="M-128 210 C-118 135 -68 112 0 112 C68 112 118 135 128 210 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round" />
+    <!-- Head & Headset outer silhouette -->
+    <circle cx="0" cy="-22" r="118" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" />
+    <!-- Actual Shoulders -->
+    <path d="M-122 210 C-112 138 -64 118 0 118 C64 118 112 138 122 210 Z" fill="url(#shirt)" stroke="#14111B" stroke-width="8" />
+    <!-- Neck -->
+    <path d="M-32 76 L-36 132 Q0 156 36 132 L32 76 Z" fill="#DF9C76" stroke="#14111B" stroke-width="7" />
+    <!-- Headband -->
+    <path d="M-108 -30 A108 108 0 0 1 108 -30" fill="none" stroke="#171921" stroke-width="24" stroke-linecap="round" />
+    <path d="M-100 -36 A102 102 0 0 1 100 -36" fill="none" stroke="#DC2626" stroke-width="4" stroke-dasharray="9 9" stroke-linecap="round" />
+    <!-- Head Face -->
+    <ellipse cx="0" cy="-14" rx="84" ry="96" fill="#E8A984" stroke="#14111B" stroke-width="7" />
+    <!-- Buzzcut Hair -->
+    <path d="M-76 -48 C-74 -102 74 -102 76 -48 C56 -64 18 -64 0 -54 C-18 -64 -56 -64 -76 -48 Z" fill="#7D685C" stroke="#14111B" stroke-width="5" />
+    <!-- Beard -->
+    <path d="M-84 -10 C-88 52 -52 94 0 98 C52 94 88 52 84 -10 C64 20 34 22 0 20 C-34 22 -64 20 -84 -10 Z" fill="#231D1C" stroke="#120E0E" stroke-width="6" />
+    <!-- Smile -->
+    <path d="M-32 28 Q0 34 32 28 Q26 52 0 52 Q-26 52 -32 28 Z" fill="#FFFFFF" stroke="#14111B" stroke-width="4" />
+    <!-- Glasses -->
+    <rect x="-64" y="-34" width="54" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.16" stroke="#111319" stroke-width="6" />
+    <rect x="10" y="-34" width="54" height="30" rx="6" fill="#FFFFFF" fill-opacity="0.16" stroke="#111319" stroke-width="6" />
+    <line x1="-10" y1="-22" x2="10" y2="-22" stroke="#111319" stroke-width="6" />
+    <!-- Eyes -->
+    <circle cx="-37" cy="-19" r="5" fill="#181216" />
+    <circle cx="37" cy="-19" r="5" fill="#181216" />
+    <!-- Earcups -->
+    <rect x="-116" y="-44" width="32" height="72" rx="14" fill="#1E202B" stroke="#0C0D12" stroke-width="6" />
+    <rect x="84" y="-44" width="32" height="72" rx="14" fill="#1E202B" stroke="#0C0D12" stroke-width="6" />
+    <path d="M-104 -26 L-94 -26 L-98 10 Z" fill="#EF4444" />
+    <path d="M104 -26 L94 -26 L98 10 Z" fill="#EF4444" />
+    <!-- Mic Boom -->
+    <path d="M98 18 Q98 68 28 62" fill="none" stroke="#14151C" stroke-width="8" stroke-linecap="round" />
+    <rect x="6" y="52" width="26" height="16" rx="8" fill="#232733" stroke="#090A0E" stroke-width="4" />
+  </g>
+</svg>
