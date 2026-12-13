@@ -53,7 +53,7 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,jpg}'],
-          globIgnores: ['mediapipe/**'],
+          globIgnores: ['mediapipe/**', '*.zip'],
           runtimeCaching: [
             {
               urlPattern: ({url}) => url.pathname.startsWith('/mediapipe/'),
